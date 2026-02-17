@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+.navbar {
+  height: 80px;
+  background: linear-gradient(135deg, #020617, #020024);
+  border-bottom: 3px solid #38bdf8;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  overflow: hidden;
+}
+.navbar-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 26px;
+  letter-spacing: 2px;
+  color: #e5e7eb;
+  position: relative;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+.navbar-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  color: #94a3b8;
+  margin-top: 4px;
+}
+.navbar-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #38bdf8, #ec4899);
+  transition: 0.4s ease;
+  transform: translateX(-50%);
+}
+
+.navbar-title:hover {
+  color: #38bdf8;
+  text-shadow: 0 0 12px rgba(56, 189, 248, 0.8);
+}
+
+.navbar-title:hover::after {
+  width: 100%;
+}
+
+.container {
+  padding: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.team-card {
+  background: #020617;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #1e293b;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.team-card.men:hover {
+  box-shadow: 0 0 30px #38bdf8;
+}
+
+.team-card.women:hover {
+  box-shadow: 0 0 30px #ec4899;
+}
+.details-card {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  background: #020617;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid #1e293b;
+}
+
+.captain-img {
+  width: 220px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
+.back-btn {
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  background: #020617;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  cursor: pointer;
+}
