@@ -1,16 +1,52 @@
-# React + Vite
+# 🏏 IPL & WPL Analytics Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional **React-based analytics dashboard** showcasing **IPL & WPL teams**, 
+their captains, titles, and journey pages with a modern UI.
 
-Currently, two official plugins are available:
+This project is built as a **placement-ready frontend project** demonstrating
+React fundamentals, routing, component-based architecture, and clean UI design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ⚛️ Built with **React + Vite**
+- 🔀 Multi-page routing using **React Router**
+- 🏏 Separate IPL (Men) & WPL (Women) teams
+- 🎨 Modern dark UI with hover effects
+- 🧭 Click team → detailed journey page
+- 🖼️ Captain images rendered dynamically
+- 📱 Responsive design
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Vite
+- **Routing:** React Router DOM
+- **Styling:** CSS (custom, modern UI)
+- **Version Control:** Git & GitHub
+
+---
+
+## 📁 Project Structure
+
+```text
+src/
+├── components/
+│   ├── Navbar.jsx
+│   └── TeamCard.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   └── TeamDetails.jsx
+│
+├── data/
+│   └── teamsData.js
+│
+├── assets/
+│   └── captains/
+│
+├── App.jsx
+├── main.jsx
+└── index.css
